@@ -8,6 +8,7 @@ import { DayObrotyInfo } from "./InfoComponents/Obrot/DayObrotyInfo";
 import { GroupObrotyInfo } from "./InfoComponents/Obrot/GroupObrotyInfo";
 import { SpadkiInfo } from "./InfoComponents/SpadkiInfo";
 import { Tasks } from "./InfoComponents/Tasks";
+import { AdminTasks } from "./InfoComponents/Admin/AdminTasks";
 import { GeneralInfo } from "./InfoComponents/GeneralInfo";
 import { ZwrotyInfo } from "./InfoComponents/ZwrotyInfo";
 import { UmowyInfo } from "./InfoComponents/UmowyInfo";
@@ -454,7 +455,12 @@ export default function HomePage() {
           )}
 
           {/* Admin tools - tylko dla superadmin */}
-          
+          {activeTab === "adminTasks" && isSuperAdmin && (
+            <AdminTasks
+              initialTaskId={initialTaskId}
+              onClearInitialId={() => setInitialTaskId(null)}
+            />
+          )}
           
 
           {activeTab === "ksoplat" && (
@@ -468,7 +474,11 @@ export default function HomePage() {
           )}
 
           {/* Komunikaty o braku uprawnień */}
-          
+          {activeTab === "adminTasks" && !isSuperAdmin && (
+            <div className="p-10 text-center text-red-500">
+              You do not have access to this page
+            </div>
+          )}
           
         </div>
       </main>
