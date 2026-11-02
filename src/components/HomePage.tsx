@@ -9,6 +9,7 @@ import { GroupObrotyInfo } from "./InfoComponents/Obrot/GroupObrotyInfo";
 import { SpadkiInfo } from "./InfoComponents/SpadkiInfo";
 import { GeneralInfo } from "./InfoComponents/GeneralInfo";
 import { ZwrotyInfo } from "./InfoComponents/ZwrotyInfo";
+import { UmowyInfo } from "./InfoComponents/UmowyInfo";
 import { KsoPlatInfo } from "./InfoComponents/KsoPlatInfo";
 import { MapInfo } from "./InfoComponents/MapInfo";
 import { UstaleniaInfo } from "./InfoComponents/UstaleniaInfo";
@@ -436,7 +437,7 @@ export default function HomePage() {
 
           {activeTab === "zwroty" && <ZwrotyInfo />}
 
-          
+          {activeTab === "umowy" && (<UmowyInfo />)}
 
           {activeTab === "map" && <MapInfo />}
 
