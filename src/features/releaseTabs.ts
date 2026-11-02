@@ -10,5 +10,6 @@ export const releasedTabs: readonly string[] = [
   "ksoplat",
   "map",
   "ustalenia",
-  "umowy"
+  "umowy",
+  "tasks"
 ];

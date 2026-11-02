@@ -1,13 +1,13 @@
 # Current release
 
-Branch: `codex/11-contracts`
+Branch: `codex/12-my-tasks`
 
-Previous step: `codex/10-sales-targets`
+Previous step: `codex/11-contracts`
 
-Add bonus/equipment contracts, thresholds and settlement schedules.
+Add task lists, comments, status changes, calendar views and calendar export.
 
-Installed tabs: general, customers, monthObroty, dayObroty, groupObroty, spadki, zwroty, ksoplat, map, ustalenia, umowy.
+Installed tabs: general, customers, monthObroty, dayObroty, groupObroty, spadki, zwroty, ksoplat, map, ustalenia, umowy, tasks.
 
-Next step: `codex/12-my-tasks`.
+Next step: `codex/13-team-tasks`.
 
 See [PUBLISHING.md](PUBLISHING.md) before pushing or merging.
