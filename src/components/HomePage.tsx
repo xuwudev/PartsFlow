@@ -7,6 +7,7 @@ import { MonthObrotyInfo } from "./InfoComponents/Obrot/MonthObrotyInfo";
 import { DayObrotyInfo } from "./InfoComponents/Obrot/DayObrotyInfo";
 import { GroupObrotyInfo } from "./InfoComponents/Obrot/GroupObrotyInfo";
 import { SpadkiInfo } from "./InfoComponents/SpadkiInfo";
+import { Tasks } from "./InfoComponents/Tasks";
 import { GeneralInfo } from "./InfoComponents/GeneralInfo";
 import { ZwrotyInfo } from "./InfoComponents/ZwrotyInfo";
 import { UmowyInfo } from "./InfoComponents/UmowyInfo";
@@ -60,7 +61,7 @@ export default function HomePage() {
   const [initialFirKod, setInitialFirKod] = useState<string | null>(null);
   const [initialMonth, setInitialMonth] = useState<string | null>(null);
   const [initialDay, setInitialDay] = useState<string | null>(null);
-  const [, setInitialTaskId] = useState<string | null>(null);
+  const [initialTaskId, setInitialTaskId] = useState<string | null>(null);
 
   const [user, setUser] = useState<string | null>(null);
   const [isSuperAdmin, setIsSuperAdmin] = useState(false);
@@ -445,7 +446,12 @@ export default function HomePage() {
             <UstaleniaInfo isSuperAdmin={isSuperAdmin} />
           )}
 
-          
+          {activeTab === "tasks" && (
+            <Tasks
+              initialTaskId={initialTaskId}
+              onClearInitialId={() => setInitialTaskId(null)}
+            />
+          )}
 
           {/* Admin tools - tylko dla superadmin */}
           
