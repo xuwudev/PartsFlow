@@ -11,5 +11,6 @@ export const releasedTabs: readonly string[] = [
   "map",
   "ustalenia",
   "umowy",
-  "tasks"
+  "tasks",
+  "adminTasks"
 ];

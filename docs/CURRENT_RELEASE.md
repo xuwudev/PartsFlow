@@ -1,13 +1,13 @@
 # Current release
 
-Branch: `codex/12-my-tasks`
+Branch: `codex/13-team-tasks`
 
-Previous step: `codex/11-contracts`
+Previous step: `codex/12-my-tasks`
 
-Add task lists, comments, status changes, calendar views and calendar export.
+Add administrator task assignment and the team workload calendar.
 
-Installed tabs: general, customers, monthObroty, dayObroty, groupObroty, spadki, zwroty, ksoplat, map, ustalenia, umowy, tasks.
+Installed tabs: general, customers, monthObroty, dayObroty, groupObroty, spadki, zwroty, ksoplat, map, ustalenia, umowy, tasks, adminTasks.
 
-Next step: `codex/13-team-tasks`.
+Next step: `codex/14-activity-log`.
 
 See [PUBLISHING.md](PUBLISHING.md) before pushing or merging.
