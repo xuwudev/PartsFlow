@@ -18,6 +18,7 @@ import { UstaleniaInfo } from "./InfoComponents/UstaleniaInfo";
 
 import toast from "react-hot-toast";
 import { useRouter } from "@tanstack/react-router";
+import { AdminLogs } from "./InfoComponents/Admin/AdminLogs";
 
 export default function HomePage() {
   const router = useRouter();
@@ -461,7 +462,14 @@ export default function HomePage() {
               onClearInitialId={() => setInitialTaskId(null)}
             />
           )}
-          
+          {activeTab === "adminLogs" && isSuperAdmin && (
+            <AdminLogs
+              onNavigate={(tab, filters) => {
+                if (filters?.taskId) setInitialTaskId(filters.taskId);
+                selectTab(tab);
+              }}
+            />
+          )}
 
           {activeTab === "ksoplat" && (
             <KsoPlatInfo
@@ -479,7 +487,11 @@ export default function HomePage() {
               You do not have access to this page
             </div>
           )}
-          
+          {activeTab === "adminLogs" && !isSuperAdmin && (
+            <div className="p-10 text-center text-red-500">
+              You do not have access to this page
+            </div>
+          )}
         </div>
       </main>
 
